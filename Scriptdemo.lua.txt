@@ -1,0 +1,96 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "UIA HUB",
+         Animation = "script tổng hợp steal a brainrot"
+         },
+        Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "http://www.roblox.com/asset/?id=8434750704682",
+       Size = {100, 100},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Tab
+     local Tab1o = MakeTab({Name = "tổng hợp uia"})
+     
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "miranda hub",
+    Callback = function()
+loadstring(game:HttpGet("https://pastefy.app/JJVhs3rK/raw"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "dupe brainrot",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/MeowOnTopHub/MeowScript/refs/heads/main/NewUpdate"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "vn hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/replit8173/VietnamHub/refs/heads/main/VietnamseHub.lua", true))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "chill hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/tienkhanh1/spicy/main/Chilli.lua"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = " RIFA HUB",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/alexscriptsgg/RifaHub/refs/heads/main/Best-sab-script"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "ajjan hub",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/onliengamerop/Steal-a-brainrot/refs/heads/main/Protected_3771863424757750.lua.txt"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "phong bạt",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Crypoth/StealABrainRotSpawner/refs/heads/main/XwareSpawner"))()  
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "UCT HUB",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/UCT-hub/main/refs/heads/main/stealabrainrot"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "INVISIBLE HUB",
+    Callback = function()
+loadstring(game:HttpGet("https://pastefy.app/o9mKKAda/raw"))()
+  end
+  })
+  AddButton(Tab1o, {
+     Name = "ZENIKAZE HUB",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ZenithExility/ZenikazeHub/refs/heads/main/ZenikazeV3.1"))()
+  end
+  })
